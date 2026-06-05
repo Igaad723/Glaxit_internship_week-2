@@ -1,0 +1,13 @@
+🧰 Tools
+
+* Python (3.8 or higher)
+* VS Code / PyCharm / any code editor
+* Terminal / Command Prompt
+
+---
+
+📚 Libraries
+
+* requests
+* beautifulsoup4 (bs4)
+* pandas
